@@ -14,6 +14,10 @@ This is the one doc I work from for the webinar. It merges:
 3. The 12 Nov SOP draft
 4. ChatGPT
 
+**Linked docs:**
+- Self-booked Freeman calls: triage with library/bf-triage-flow.md.
+- Closing a lead myself: library/bf-close-call.md (follows the remodelled 9-slide deck).
+
 **DRAFT.** Pricing and closing go live only once Freeman's answers to the open questions (bottom of this doc) are in. Until then my normal rules stand: no prices or plans in Close notes, and money questions go to Freeman.
 
 ---
