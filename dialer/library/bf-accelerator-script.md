@@ -7,6 +7,13 @@ Built 12 Nov from Freeman's draft SOP (library/black-friday-webinar-sop.md).
 - Don't quote prices or send checkout links yet.
 - After sign-off, the price section below goes live.
 
+## Webinar links and status (24 Nov, from Freeman)
+- Add to calendar: https://www.addevent.com/event/8mrwmlb7nr7j
+- WhatsApp group: https://chat.whatsapp.com/DDDBuvpCTIN5SrIAECf0FM (Ray and I are admins, so we can see who joins)
+- Both links are now in **Tye — BF: Webinar Invite** and **Tye — BF: Webinar Registered (Acknowledgement)**.
+- The VSL is off for now.
+- **Don't start calling registrants yet.** Wait until Marco has set up the Close automation and sign-ups are syncing into Close. Until then, Ray is watching sign-ups.
+
 ## Lead batches (Close Smart Views, private to me)
 | Smart View | Who | Size | Lead with |
 |---|---|---|---|

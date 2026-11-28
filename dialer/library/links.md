@@ -27,6 +27,10 @@ Antoinette's Calendly links are hers. **Don't send them.** Use Tye's own booking
 
 Remember the never-say list: these are examples, not guarantees ("depending on the area and deal").
 
+## Black Friday webinar, Sun 29 Nov (from Freeman, 24 Nov)
+- Add to calendar (AddEvent): https://www.addevent.com/event/8mrwmlb7nr7j
+- Webinar WhatsApp group: https://chat.whatsapp.com/DDDBuvpCTIN5SrIAECf0FM (I'm an admin, so I can see who joins)
+
 ## Community + socials
 - Skool community: https://www.skool.com/freemans-property-academy-8462/about
 - YouTube: https://www.youtube.com/@FreemanRichards

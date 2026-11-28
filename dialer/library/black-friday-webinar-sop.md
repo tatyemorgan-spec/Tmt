@@ -3,7 +3,8 @@
 My summary of Freeman's "Setter Sales Process SOP" v1.0. It's still a **draft for team sign-off at the Monday 16 Nov meeting**. Until Freeman approves it, my normal rules stay in place (no prices or payment plans with VSL leads, and money questions go to Freeman).
 
 ## Key dates
-- **Webinar:** Sun 29 Nov.
+- **Webinar:** Sun 29 Nov. Calendar: https://www.addevent.com/event/8mrwmlb7nr7j · WhatsApp group: https://chat.whatsapp.com/DDDBuvpCTIN5SrIAECf0FM
+- **24 Nov:** VSL is off. Registrant calls start once Marco's Close automation syncs sign-ups; Ray covers sign-ups until then.
 - **Offer closes:** Tue 1 Dec (only if it's actually enforced).
 - **Teaching starts:** Mon 7 Dec.
 - **Holiday pause:** 21 Dec – 3 Jan.
