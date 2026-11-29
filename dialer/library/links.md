@@ -29,6 +29,7 @@ Remember the never-say list: these are examples, not guarantees ("depending on t
 
 ## Black Friday webinar, Sun 29 Nov (from Freeman, 24 Nov)
 - Add to calendar (AddEvent): https://www.addevent.com/event/8mrwmlb7nr7j
+- Zoom join link (6pm UK, from Ray's 29 Nov reminders): https://us06web.zoom.us/j/85101014133?pwd=ejCCwxb1LA2bLvpbQmGrCbHgiKkD52.1
 - Webinar WhatsApp group: https://chat.whatsapp.com/DDDBuvpCTIN5SrIAECf0FM (I'm an admin, so I can see who joins)
 
 ## Community + socials
