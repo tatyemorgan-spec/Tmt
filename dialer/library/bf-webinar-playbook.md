@@ -34,7 +34,8 @@ This is the one doc I work from for the webinar. It merges:
   - "If after the first month you want more one-to-one, you can upgrade."
   - "Freeman normally charges from £3,000. This gets you started for far less, so you keep more capital for the business."
   - Only use the gym line if it fits the person. Ask "Do you exercise or go to the gym?" first.
-- **Out-of-funnel leads** (OSA/organic, never heard of the webinar): send them Marco's Black Friday replay page (the Freeman video covering the whole programme) and make watching it a condition before booking Freeman. "Watch this first, then let's talk, and I can get you in with Freeman sooner." *Link still needed from Freeman/Marco.*
+- **Replay video (Loom):** https://www.loom.com/share/b144261d670e4531a8a4dac8b850f111. Send it to anyone who registered but didn't join, or joined and left early. Close SMS templates (shared): "Webby 29 Nov: didn't make it (replay video)" and "Webby 29 Nov: left early (replay video)". Call once they've watched, then book Freeman.
+- **Out-of-funnel leads** (OSA/organic, never heard of the webinar): send them Marco's Black Friday replay page (the Freeman video covering the whole programme) and make watching it a condition before booking Freeman. "Watch this first, then let's talk, and I can get you in with Freeman sooner." Use the Loom replay above unless Marco's page link comes through.
 - **Freeman's calls are action-based and closing in ~30 mins.** Pre-calls must set that frame.
 - **Payment plans:** Freeman is happy to offer them, Academy included. Payment options are still his to present on the call; don't put them in Close notes.
 
