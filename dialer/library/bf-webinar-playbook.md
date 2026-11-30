@@ -22,6 +22,22 @@ This is the one doc I work from for the webinar. It merges:
 
 ---
 
+## 0. Freeman's steer (30 Nov call). Applies to every webinar call this week
+
+- **Deadline:** speak to everyone (booked, attended-no-book, registered-no-show) by **Wed 2 Dec**. Calls run up to 11pm Mon–Wed.
+- **Split:** Ray owns attended-but-didn't-book. Tye owns the booked calls. Both cover registered-didn't-join. Freeman's goal is 10 closes by Thursday.
+- **Move Thursday bookings to Tue/Wed.** Freeman only opened Mon–Wed; anything that landed on Thursday gets moved forward. If someone hasn't replied, text that the call will be cancelled.
+- **Academy-first when money is tight or they're stalling.** Don't let them wait until they're "ready":
+  - "That's like saying you'll go to the gym once you're fitter. Get in the room now; being around people doing it will push you."
+  - "How many times have we all said 'new year, new me'?"
+  - "In the Academy you're never on your own: community chat with Freeman and Megan, questions answered, accountability."
+  - "If after the first month you want more one-to-one, you can upgrade."
+  - "Freeman normally charges from £3,000. This gets you started for far less, so you keep more capital for the business."
+  - Only use the gym line if it fits the person. Ask "Do you exercise or go to the gym?" first.
+- **Out-of-funnel leads** (OSA/organic, never heard of the webinar): send them Marco's Black Friday replay page (the Freeman video covering the whole programme) and make watching it a condition before booking Freeman. "Watch this first, then let's talk, and I can get you in with Freeman sooner." *Link still needed from Freeman/Marco.*
+- **Freeman's calls are action-based and closing in ~30 mins.** Pre-calls must set that frame.
+- **Payment plans:** Freeman is happy to offer them, Academy included. Payment options are still his to present on the call; don't put them in Close notes.
+
 ## 1. The facts (from Freeman's deck; quote nothing else)
 
 **Programme:** Property Wealth Academy, a 12-week programme covering Rent-to-Rent and Airbnb Management.
