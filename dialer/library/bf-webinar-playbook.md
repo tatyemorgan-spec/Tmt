@@ -151,6 +151,46 @@ Attendance: I don't assume it. If Close or the webinar platform doesn't show it,
 
 ---
 
+## 3b. Follow-up call script: webinar leads nobody's spoken to yet (Tye, 1 Dec)
+
+For registrants and attended-no-book leads with no call from Ray or me since Sunday. One rule throughout: **find out if they watched, and how much, before anything else.**
+
+**Open**
+"Hi [Name], it's Tye from Freeman Richards' team. You signed up for Freeman's Airbnb webinar on Sunday. Did you manage to join it?"
+
+**A. Didn't watch, or caught less than half**
+1. "No worries. What got you interested enough to sign up in the first place?"
+2. "Freeman's put together a 20-minute run-through that sums up the webinar: the Black Friday options, the rent-to-rent and management strategies, and a proper intro to Freeman and his work."
+3. "It's key you watch that before we even look at putting you through to Freeman to talk about investing in the mentorship. That way the call's actually useful for you."
+4. "I'll send it now. When can you watch it, today or tomorrow?"
+5. Lock the callback: "Great, I'll call you [same day / next day] at [time] once you've seen it." Set the task for that time.
+6. Send: the "Webby 29 Nov: didn't make it (replay video)" template (Loom replay).
+
+**B. Watched all of it, or nearly to the end**
+1. "What did you think?" Let them talk.
+2. "What stood out the most for you?"
+3. "What stopped you booking in with Freeman at the end?" Don't argue, just understand it.
+4. Then qualify (same as before the webinar):
+   - **Why:** "What's made you interested in this?" Then "Why does that matter to you right now?"
+   - **How long:** "How long have you been looking at property or Airbnb?"
+   - **Who else:** "Is anyone else involved in the decision, a partner or family?" If yes, they need to be on the Freeman call.
+   - **Money, two questions:** "How much have you got saved that you'd be ready to commit to the education and mentorship?" Then, separately: "And how much would you have set aside to actually get the business started?"
+   - **Check it's real (Freeman, 1 Dec):** "Is that money ready to go now, or tied up?" If it's not liquid, they're not cash-ready yet: nurture with a date.
+5. **Route:**
+   - Ready, money liquid, decision maker available: book Freeman same day or next day.
+   - Interested but money not ready: agree a dated follow-up.
+   - Not a fit: log the real reason.
+
+**C. Caught part of it (left before the offer)**
+Ask what they saw and what they thought, then treat them as A: send the run-through, agree a time, call back.
+
+**Always**
+- Log the call and the next step in Close. Every lead gets a dated task.
+- No prices or payment options on this call. Freeman covers the investment.
+- If no answer: one voicemail, then the replay text, then try again next day.
+
+---
+
 ## 4. The slide flow (Freeman's deck, 7 slides; screen-share it, or send it in advance)
 
 **Frame first (Freeman's words, keep it):**
