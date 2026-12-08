@@ -1,5 +1,7 @@
 # Five-minute first call (Freeman, 30 Oct)
 
+> **Replaced for new-app plans on 8 Dec by library/first-call-flow.md (Tye's 11-step flow).** Kept for reference.
+
 Freeman's new flow for the first call on a new app. It overrides the long qualifying flow for first calls. The aim is to get the vital info in about 5 minutes, route them, and let the training video (the sales asset) do most of the talking. The why ladder, the partner question and the Freeman booking move to the check-in after they've watched the video.
 
 Every new call plan builds its CONVERSATION FLOW from these 8 steps, filled in from their application (use their answers, in their words). Go by the question, not the Q number, since funnels differ.
