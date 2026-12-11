@@ -48,21 +48,7 @@ If they don't quite get it, explain the route in one line:
 ## 7. Funds check
 > "On the application you said [their range]. What have you set aside comfortably to invest in this? Is it closer to [low end] or [high end]? And what does credit look like?"
 
-## 8. Who's involved + why a mentor
-- "Who are you starting this with? Is it just you, or is anyone else involved, a partner or family? Does anyone else have a say in the decision?"
-- If someone else has a say: "They'll need to be on the call with Freeman too."
-- "Can I ask you something? There's so much free stuff out there: ChatGPT, YouTube, TikTok. Why do you want a mentor rather than doing it yourself with the free tools?"
-
-## 9. Investment upfront
-> "Before we go any further, I want to be upfront with you so there are no surprises. Working one-to-one with Freeman isn't free (I know his name's Freeman!). The mentorship starts from £3,000 for three months, and that's separate from anything that goes into a property. Is that something that's affordable and manageable for you right now?"
-
-Stay silent until they answer. "Maybe" isn't an answer: "Is that a yes, that's manageable?"
-- **Yes:** "Are you sure?" Then: "That's three months one-to-one with Freeman: the coaches, the community, and the systems to get you set up."
-- **Too tight:** "No worries at all. I'd rather be honest now than waste your time. I'll send you some of Freeman's free videos, and if anything changes or he runs an offer, I'll let you know." If they're booked, free the Freeman slot.
-
-This £3,000 line is the only figure allowed. No other prices, and no payment plans, instalments or discounts.
-
-## 10. Route
+## 8. Route
 Pick the route the same way as in new-app-flow.md:
 - ASA2 £5k+ → rent-to-rent (£7k+: never mention management).
 - ASA2 under £5k → management.
@@ -74,6 +60,20 @@ Pick the route the same way as in new-app-flow.md:
 
 **Management:**
 > "With what you've got, management is the strategy that fits: you run Airbnbs for landlords and take a cut, so you build income without needing to rent the property yourself. How does that provisionally sound?"
+
+## 9. Who's involved + why a mentor
+- "Who are you starting this with? Is it just you, or is anyone else involved, a partner or family? Does anyone else have a say in the decision?"
+- If someone else has a say: "They'll need to be on the call with Freeman too."
+- "Can I ask you something? There's so much free stuff out there: ChatGPT, YouTube, TikTok. Why do you want a mentor rather than doing it yourself with the free tools?"
+
+## 10. Investment upfront
+> "Before we go any further, I want to be upfront with you so there are no surprises. Working one-to-one with Freeman isn't free (I know his name's Freeman!). The mentorship starts from £3,000 for three months, and that's separate from anything that goes into a property. Is that something that's affordable and manageable for you right now?"
+
+Stay silent until they answer. "Maybe" isn't an answer: "Is that a yes, that's manageable?"
+- **Yes:** "Are you sure?" Then: "That's three months one-to-one with Freeman: the coaches, the community, and the systems to get you set up."
+- **Too tight:** "No worries at all. I'd rather be honest now than waste your time. I'll send you some of Freeman's free videos, and if anything changes or he runs an offer, I'll let you know." If they're booked, free the Freeman slot.
+
+This £3,000 line is the only figure allowed. No other prices, and no payment plans, instalments or discounts.
 
 ## 11. Freeman slot + video + check-in
 **Booked:**
