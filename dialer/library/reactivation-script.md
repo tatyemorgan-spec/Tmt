@@ -1,0 +1,95 @@
+# Reactivation script: bringing old leads back (Q1 2027)
+
+For leads who said "new year", "January", "once the house completes", "once my wife's on board", and went quiet. They've already met us. We're not starting from scratch: we pick up where they left off, find out whether it's a priority now, and either book Freeman or let them go cleanly.
+
+It's built on the reactivation playbook the big sales teams use (Hormozi-style):
+1. **Use their words, not ours.** Open with the exact thing they told us last time. It proves we listened and stops it sounding like a cold call.
+2. **One easy question.** "Is this still something you want to do this year?" A yes, a no or a "not yet" are all useful answers.
+3. **Give a real reason why now.** It's a new year, Freeman's taking on his January group, and his one-to-one spots are limited. Never invent scarcity or a deadline.
+4. **Find what's changed.** The blocker last time was money, a partner or time. Is it gone?
+5. **Take it away if it isn't a priority.** Offering to close the file is what gets the honest answer. People lean in when you stop chasing.
+6. **Short cadence, then park.** Four touches over two weeks, then a "close the loop" text. No endless chasing.
+
+Rules don't change: no prices except the exact £3,000 line, no payment plans, discounts or "lifetime support". Don't repeat old Black Friday or webinar prices; if they bring one up, "Freeman will go through the options on the call." Scotland: no rent-to-rent.
+
+---
+
+## Before you dial (60 seconds)
+Read their last note and fill in four things:
+- **Their words:** what they said they were waiting for ("January's my time", "after the house move", "need my wife's buy-in").
+- **Money last time:** their figure and whether it was savings or tied up.
+- **Who decides:** partner, wife, husband, sister.
+- **How far they got:** application only, a call with me, or a Freeman call (and what Freeman noted).
+
+---
+
+## The call (8–10 minutes)
+
+**1. Open with their words (30 seconds)**
+> "Hi [Name], it's Tye from Freeman Richards' team. Happy New Year! When we spoke in [month], you said [their words, e.g. 'January was going to be your time']. I said I'd give you a ring, so here I am. Have you got five minutes?"
+
+**2. The priority question (the fork)**
+> "Honestly, is getting [their goal: first Airbnb / extra £3k a month / out of the night shifts] still a priority for you this year, or has life moved on? Either answer's completely fine."
+
+- **"Yes, now"** → go to step 3.
+- **"Yes, but later"** → "What needs to happen first, and when will that be?" Get a **specific month and the reason**. Set a task for that date. Offer the January webinar invite (no prices). End warm.
+- **"No / not really"** → the takeaway: "No problem at all. I don't want to keep chasing you. Shall I close your file for now? If anything changes, my number's here." Mark it and move on. (Half the time the honest answer comes after this.)
+
+**3. What's changed?**
+> "Last time the thing holding you back was [money / your wife wanting to be involved / the hours]. Where are you with that now?"
+
+- Money: "What have you got set aside now, roughly? Is it in savings, or tied up in something?"
+- Partner: "Have you and [partner] talked it through? What does [partner] think?"
+- Time: "What do your hours look like this year?"
+
+**4. Re-qualify fast (only what's unknown)**
+- Still in [location]? (Scotland → management only.)
+- £5k+ → rent-to-rent. Under £5k (or Scotland) → management, with the "want to hear it?" micro-commitment.
+- Who'll be on the call with Freeman?
+
+**5. The gap (make it real)**
+> "If we fast forward to this time next year and nothing's changed, still [their pain: the shifts / one income / renting], how would that feel?"
+
+Then stay quiet. Let them answer.
+
+**6. Ready now or still curious?**
+> "Can I be honest? Freeman's one-to-one spots are limited, and January's when most people want to start, so I only put people forward who are ready to take action. Is this something you want to change now, or are you still at the researching stage?"
+
+**7. The £3,000 line, word for word** (if it hasn't been said cleanly before, or the money's changed)
+> "Before we go any further, I want to be upfront with you so there are no surprises. Working one-to-one with Freeman isn't free (I know his name's Freeman!). The mentorship starts from £3,000 for three months, and that's separate from anything that goes into a property. Is that something that's affordable and manageable for you right now?"
+
+"Maybe" isn't an answer: "Is that a yes, that's manageable?"
+
+**8. Close**
+- Freeman call done before → book a **follow-up with Freeman**, partner on it: "Freeman remembers you. Shall I get you both back on with him this week so you can pick up where you left off?"
+- No Freeman call yet → book the first Freeman call.
+- Google Meet set-up, the route video and one student story like them, "the one rule: watch it before the call", and a check-in at an exact time.
+
+---
+
+## Special cases
+- **They lost money with another mentor / "is it a scam?"** (e.g. Emmanuel A., Marshall): agree first. "That makes complete sense after what happened." Then show proof (Trustpilot, Companies House, student stories), and offer a short partner call with Freeman before any commitment.
+- **Partner was the blocker** (Justin, Daniel, Adetitun, David F., Femi): "Would it help if [partner] had 15 minutes with Freeman on their own, so they can ask anything?" Book them together.
+- **Signed up or committed, then stalled** (Bella, Olajumoke, Justin): don't re-sell. "What got in the way last time?" Then hand straight to Freeman to pick up the agreement. Don't discuss terms yourself.
+- **Life event** (illness, family emergency, funeral, new baby): human first. "How are you and the family?" Only talk business if they bring it up or sound ready.
+- **"Has the price changed?" / asks about old offers:** "Freeman will go through exactly what fits on the call." No numbers beyond the £3,000 line.
+
+---
+
+## Cadence when they don't pick up (max 4 touches, then park)
+1. **Day 1:** call and text:
+   > "Hi [Name], it's Tye from Freeman's team. Happy New Year! You mentioned [their words]. Is getting your first Airbnb still on the cards for this year?"
+2. **Day 3:** call at a different time of day (evening if they're 9–5, late morning if they're on shifts). No text.
+3. **Day 7:** call and a short text:
+   > "Hi [Name], Tye again. Freeman's planning his January group. Would you like me to save you a chat with him, or is now not the right time?"
+4. **Day 14: close the loop** (text, then park the lead):
+   > "Hi [Name], I don't want to keep chasing, so I'll close your file for now. If Airbnb's still something you want this year, just reply here and I'll set things up with Freeman."
+
+If they reply to any of these, call within the hour.
+
+Every text is a draft for me to approve before it's sent.
+
+---
+
+## What to log after every reactivation call
+In the Close note: **Priority now? (yes now / yes later [month] / no)**, money today, who decides, the blocker, the next step with a date. Then set the task. Yes-later leads get a task on the exact month they gave, and nothing in between.
