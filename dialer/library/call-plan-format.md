@@ -69,6 +69,18 @@ The check-in is where the why gets locked in. The flow is:
 4. Then excitement, partner, and confirm the Freeman slot (or book it). Set expectations: it's a plan for their situation, not a price.
 In LIKELY CONCERNS, include the flat "it looks good" answer → dig for the real why before confirming.
 
+### Pre-Freeman checklist (26 Dec, library/show-rate-playbook.md): every pre-Freeman plan covers these
+- Check-in at least 24 hours before Freeman. Video not watched = move the Freeman call.
+- Partner: confirmed on the call (name), or a clear "I decide". If there's a partner, ask "What did [partner] think of the video?" Partner not on board = book a call with both, not Freeman.
+- £3,000: if it wasn't said cleanly on the first call, say the line now and ask "How does that sit with you?"
+- Payment ready: "Is the money in an account you can use on the day? Any limits on your card or banking app?"
+- Night before: send proof (Trustpilot, a case study that looks like them).
+- Day of: text in the morning, then call 1 hour before (quiet place, Google Meet, link, partner there). No reply = tell Freeman.
+- Notes for Freeman include: payment-ready, and partner on the call yes/no.
+
+### After-Freeman plans
+Get the outcome from Freeman within 2 hours and log it. Verbal yes = finish the payment that evening (or at the time Freeman sets). Decision call = within 48 hours, both partners confirmed. No outcome logged = ask Freeman first, before calling the lead.
+
 ## No-answer text: building blocks
 Pick the one that fits, then personalise the [bracket] with something from their history:
 - **First attempt, new application:** "Hi [Name], it's Tye from Freeman's team. Just tried you about your application to work with Freeman. When's a good time for a quick 5-min chat?"

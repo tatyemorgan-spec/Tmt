@@ -68,8 +68,10 @@ From both calls, this is what he relied on (or had to fix himself):
 | **Their exact words** | He leaned on "real mentor" and "every money I made is from my sweat". | Quote their phrases in the notes. |
 | **Likely objection** | "What if there are no bookings?" | Note the objection they raised with me so he can pre-empt it. |
 | **After the call** | He handed Mary back to me to chase the payment after 4pm. | Same-day follow-up on anything left open. |
+| **Payment working on the day** | Ben's card declined; later, one bank security block and one frozen card stopped payment. | Ask before the call: money in a usable account, any limits on the card or app. |
+| **Outcome logged** | Several Freeman calls (Oct–Nov) had no outcome in Close and the leads went cold. | Get the outcome within 2 hours and log it; lock in the next step with a day and time. |
 
-**Notes for Freeman (before every call):** funds (exact, liquid), why in their words, goal in numbers, work and pain, decision-maker, video watched (yes/partly/no), the objection they raised, anything sensitive.
+**Notes for Freeman (before every call):** funds (exact, liquid), payment-ready (money in a usable account, any card or app limits), partner on the call (yes/no), why in their words, goal in numbers, work and pain, decision-maker, video watched (yes/partly/no), the objection they raised, anything sensitive.
 
 ---
 
