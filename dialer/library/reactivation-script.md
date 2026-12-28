@@ -1,5 +1,16 @@
 # Reactivation script: bringing old leads back (Q1 2027)
 
+> **28 Dec update: reopen calls now run on library/call-script.md (the same four blocks as new leads). Only Block 1 changes, as below. The cadence and special cases further down still apply.**
+>
+> **Block 1 (0–3 min): their words, then the fork.** "Hi [Name], it's Tye from Freeman's team. Happy New Year! When we spoke in [month], you said [their words]. I said I'd give you a ring, so here I am. Got 10 minutes?" Then: "Honestly, is [their goal] still a priority this year, or has life moved on? Either's fine." Yes now → carry on. Yes later → "What needs to happen first, and when?" (month + reason, set the task, end warm). No → "No problem. I don't want to keep chasing you. Shall I close your file for now?"
+>
+> **Block 2 (3–6 min):** "Last time what held you back was [money / partner / hours]. Where are you with that now?" Money now and access ("savings you could use straight away?"), the date and why, the "if Freeman built a plan…" question, play-back.
+>
+> **Block 3 (6–9 min):** as call-script.md (re-route if the money's changed). Old prices raised → "Freeman will go through exactly what fits on the call."
+>
+> **Block 4 (9–12 min):** had a Freeman call → "Freeman remembers you. Shall I get you [both] back on with him this week to pick up where you left off?" Never had one → the normal close, then library/video-check-in.md.
+
+
 For leads who said "new year", "January", "once the house completes", "once my wife's on board", and went quiet. They've already met us. We're not starting from scratch: we pick up where they left off, find out whether it's a priority now, and either book Freeman or let them go cleanly.
 
 It's built on the reactivation playbook the big sales teams use (Hormozi-style):
