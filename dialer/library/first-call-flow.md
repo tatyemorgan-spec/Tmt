@@ -1,3 +1,5 @@
+> **Superseded for live calls by library/call-script.md (28 Dec).** Kept for reference.
+
 # First call flow: 12 minutes, four blocks (Tye + Freeman, 14 Dec)
 
 **Show-rate additions (26 Dec, from the Oct–Dec wins and losses): see library/show-rate-playbook.md.** The partner question, a clean £3,000 line with a pause, the payment-ready check, and a Freeman slot within 48 hours that fits everyone's shifts are now part of every first call.
