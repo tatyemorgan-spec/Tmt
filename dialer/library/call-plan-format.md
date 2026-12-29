@@ -61,6 +61,14 @@ A call that only confirms logistics is a "receptionist" call. Every plan must ha
 - "Why does [their goal] matter to you?" / "What happens if nothing changes?"
 If their why is already known, quote it and plan to use it to book. If it isn't, write "Why: unknown" in WHERE THEY'RE AT. No clear why = don't book Freeman yet.
 
+## New Year check-in plans (old leads, Q1 2027)
+Every reactivation / New Year check-in plan includes the "Not ready yet" handling from library/reactivation-script.md. In LIKELY CONCERNS write it for that lead:
+- Their core why from last time (their words), or "Why: unknown" plus "What made you apply in the first place?"
+- What "not ready" probably means for them (money / time / partner / fear) and the one question to test it.
+- The challenge line using their own past words: "You said the same at [month]. If we wait until [later], what's going to be different?"
+- The small next step: a Freeman slot this week. Only accept "later" with a real reason and a month.
+Never plan a "no problem, take care" exit.
+
 ## Video check-in plans (after they've watched the video)
 The check-in is where the why gets locked in. The flow is:
 1. How did you find the video? What stood out? Why do you think Freeman's a good fit for you?

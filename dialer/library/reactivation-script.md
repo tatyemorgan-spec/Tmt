@@ -2,7 +2,7 @@
 
 > **28 Dec update: reopen calls now run on library/call-script.md (the same four blocks as new leads). Only Block 1 changes, as below. The cadence and special cases further down still apply.**
 >
-> **Block 1 (0–3 min): their words, then the fork.** "Hi [Name], it's Tye from Freeman's team. Happy New Year! When we spoke in [month], you said [their words]. I said I'd give you a ring, so here I am. Got 10 minutes?" Then: "Honestly, is [their goal] still a priority this year, or has life moved on? Either's fine." Yes now → carry on. Yes later → "What needs to happen first, and when?" (month + reason, set the task, end warm). No → "No problem. I don't want to keep chasing you. Shall I close your file for now?"
+> **Block 1 (0–3 min): their words, then the fork.** "Hi [Name], it's Tye from Freeman's team. Happy New Year! When we spoke in [month], you said [their words]. I said I'd give you a ring, so here I am. Got 10 minutes?" Then: "Honestly, is [their goal] still a priority this year, or has life moved on? Either's fine." Yes now → carry on. Yes later / not ready → don't let it go: run "Not ready yet: get the core why, then challenge" (step 2 below) before accepting a month + reason. No → "No problem. I don't want to keep chasing you. Shall I close your file for now?"
 >
 > **Block 2 (3–6 min):** "Last time what held you back was [money / partner / hours]. Where are you with that now?" Money now and access ("savings you could use straight away?"), the date and why, the "if Freeman built a plan…" question, play-back.
 >
@@ -43,8 +43,46 @@ Read their last note and fill in four things:
 > "Honestly, is getting [their goal: first Airbnb / extra £3k a month / out of the night shifts] still a priority for you this year, or has life moved on? Either answer's completely fine."
 
 - **"Yes, now"** → go to step 3.
-- **"Yes, but later"** → "What needs to happen first, and when will that be?" Get a **specific month and the reason**. Set a task for that date. Offer the January webinar invite (no prices). End warm.
-- **"No / not really"** → the takeaway: "No problem at all. I don't want to keep chasing you. Shall I close your file for now? If anything changes, my number's here." Mark it and move on. (Half the time the honest answer comes after this.)
+- **"Yes, but later" / "not ready yet"** → don't accept it straight away. Run **"Not ready yet": get the core why, then challenge** (below) first. Only if there's a real blocker with a date: get a **specific month and the reason**, set a task for that date, offer the January webinar invite (no prices), end warm.
+- **"No / not really"** → one round of the core-why questions first ("What's changed since you applied?"). If it's still a clear no, then the takeaway: "No problem at all. I don't want to keep chasing you. Shall I close your file for now? If anything changes, my number's here." (Half the time the honest answer comes after this.)
+
+### "Not ready yet": get the core why, then challenge
+Never "no problem, take care". They applied for a reason. Find it, make it real, then test whether "later" is real. Calm and curious, never pushy.
+
+**1. Go back to why they applied**
+> "Totally get it. Can I ask, what made you apply in the first place?"
+> "And what's going on day to day that made you want that?"
+
+Keep going one level deeper until you hear the pain, not the idea. Never answer it for them.
+- "Why does that matter to you?"
+- "How long has it felt like that?"
+- "What would it mean for you and [family] if that changed this year?"
+
+**2. Play it back**
+> "So you wanted [goal] because [pain], and that's still there now. Have I got that right?"
+
+**3. Find what "not ready" actually means**
+> "When you say not ready, what does ready look like? What has to be in place?"
+
+Then sort it:
+- **Money** → "What have you got set aside now, roughly? Is it in savings or tied up?" If it fits the route, it isn't a money problem: "So the money's there. What's really holding you back?"
+- **Time / work** → "What do your hours look like? Freeman builds the plan around your shifts, not the other way round."
+- **Partner** → "Is it you who's not ready, or [partner]? Would it help if they had 15 minutes with Freeman to ask anything?"
+- **Fear / "need to research more"** → "What would you need to see or know to feel confident? That's exactly what the call with Freeman is for." Offer proof (student story like them, Trustpilot).
+- **Vague ("just not the right time")** → "What would make it the right time? Has anything changed since you applied?"
+
+**4. Challenge it (cost of waiting)**
+> "Can I be honest with you? You said the same at [month]. If we wait until [their 'later'], what's actually going to be different?"
+> "And if nothing changes and you're still [their pain] this time next year, how would that feel?"
+
+Stay quiet. Let them answer.
+
+**5. Make the next step small**
+> "Here's what I'd suggest. Speaking to Freeman doesn't commit you to anything. It's a plan for your situation. If it doesn't fit, you'll know exactly what to get in place and when. Shall I find you a slot this week?"
+
+**6. Only then accept "later"**, and only with a real reason and a date: "So what needs to happen first, and by when?" Get the month and the reason, set the task, and say: "I'll ring you on [date], and we'll pick up exactly from here."
+
+If the why never shows up (no pain, "just looking"), don't book Freeman. Note "no core why" and park on the cadence below.
 
 **3. What's changed?**
 > "Last time the thing holding you back was [money / your wife wanting to be involved / the hours]. Where are you with that now?"
@@ -103,4 +141,4 @@ Every text is a draft for me to approve before it's sent.
 ---
 
 ## What to log after every reactivation call
-In the Close note: **Priority now? (yes now / yes later [month] / no)**, money today, who decides, the blocker, the next step with a date. Then set the task. Yes-later leads get a task on the exact month they gave, and nothing in between.
+In the Close note: **Priority now? (yes now / yes later [month] / no)**, their core why (their words), what "not ready" really was (money / time / partner / fear / no core why), money today, who decides, the next step with a date. Then set the task. Yes-later leads get a task on the exact month they gave, and nothing in between.
